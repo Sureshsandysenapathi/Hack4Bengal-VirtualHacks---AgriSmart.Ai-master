@@ -149,7 +149,7 @@ Database (SQLAlchemy)
 
 ## 🔗 Useful Links
 
-- 🧠 **GitHub Repository:** [AgriSmart.Ai](https://github.com/Srinjoy2004/Hack4Bengal-VirtualHacks---AgriSmart.Ai)
+- 🧠 **GitHub Repository:** [AgriSmart.Ai](https://github.com/Sureshsandysenapathi/Hack4Bengal-VirtualHacks---AgriSmart.Ai-master)
 - 📄 **Project Documentation:** [AgriSmart.Ai Docs](#) *(Link to be provided)*
 
 ---
@@ -166,8 +166,8 @@ Database (SQLAlchemy)
 ## 🤝 Team
 
 **Team Name:** AgriSmart.Ai  
-👨‍💻 **Team Lead:** Srinjoy Pramanik
-**Team Members :** Arpan Chowdhury I Syed Md.Musharraf I Subhabilas
+👨‍💻 **Team Lead:** senapathi Suresh
+**Team Members :** Rakesh s I Ganesh k I Jagadeesh v I Lavanya k
 
 🏫 **Hackathon:** Hack4Bengal Virtual Hacks
 
